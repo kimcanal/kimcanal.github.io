@@ -38,7 +38,7 @@ No external frameworks or build tools are used.
 
 ## Features
 
-* Dark theme
+* Light and dark theme (Auto / Light / Dark switch, remembers your choice)
 * Hand-curated featured projects (optional thumbnails), enriched with stars / language / last update from the GitHub API when available
 * Resume link and solved.ac profile badge in the sidebar
 * Email copy-to-clipboard button
@@ -72,7 +72,6 @@ The site is the source of truth for descriptions and links (kept in sync with th
 * [Systems Programming Labs (CSE4100)](https://github.com/kimcanal/SysProgramming)
 * [Yacht Dice — Multiplayer & AI Coach](https://github.com/kimcanal/yacht-multi-with-suggestions) — [play](https://yatch-game.cloud/)
 * [CLUMI UNIVERSE — Café Website](https://github.com/kimcanal/clumiuniverse) — [live](https://clumiuniverse.netlify.app/)
-* [FastAPI To-Do & CI/CD Pipeline](https://github.com/kimcanal/FASTAPI-TODOs)
 * [Gangnam · Yeoksam Taxi Digital Twin](https://github.com/kimcanal/yeoksam-taxi) — [demo](https://yeoksam-taxi.kenny31.workers.dev/)
 
 ---
